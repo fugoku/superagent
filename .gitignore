@@ -28,8 +28,6 @@ bin/
 *.exe
 
 # Environment files
-.env
-.env.local
 .env.*.local
 
 # OS files
@@ -37,7 +35,6 @@ bin/
 Thumbs.db
 
 # Editor files
-.vscode/
 .idea/
 *.swp
 *.swo
